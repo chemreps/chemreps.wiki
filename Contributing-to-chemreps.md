@@ -22,7 +22,7 @@ Thanks for wanting to contribute. Here's some steps to get started.
 # Once you finish making the required changes
 1. Squash your commits. Squashing your commits takes all of the commits you made along the way and combines them into a single commit. This rewrites the history on the branch so it only has 1 (or a few) commit(s). 
 2. Run `git log` and see how many commits back you want to commit. Copy the hash (all the numbers) of that commit. If you made 8 commits grab the hash of the commit 9 commits back.
-3. Now we squash. Run `git rebase -i [INSERT HASH HERE]`. This will bring up a list of the commits since the commit you chose. By default all of the commits will say `pick`. For the commits you want to squash, change 'pick' to 'squash' or just 's'.
-4. Since we are rewriting history we need to force push `git push --force`.
+3. Now we squash. Run `git rebase -i [INSERT HASH HERE]`. This will bring up a list of the commits since the commit you chose. By default all of the commits will say `pick`. For the commits you want to squash, change 'pick' to 'squash' or just 's'. Squashed commits are joined into the first pick commit above.
+4. Since we are rewriting history, we need to force push `git push --force`.
 5. Open a pull request from the named branch on your fork to Dakota's repo. This can be done using the browser.
 6. Once the pull request is merged you can delete the named branch. This can also be done using the browser.
