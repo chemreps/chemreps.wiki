@@ -4,6 +4,10 @@ Thanks for wanting to contribute. Here's some steps to get started.
 1. Fork this repo by clicking the button in the top right.
 2. Clone your fork repo to your computer `git clone https://github.com/[INSERT YOUR USERNAME]/chemreps.git`
 
+# Set up the pre-commit hooks
+1. Install the required package using pip. Run `pip install pre-commit`
+2. Install the necessary hooks to your `.git` folder. Do this in the git repository that you cloned. (If you install with the `--user` flag make sure you have the path where pre-commit is installed in your path usually `/.local/bin`) Run `pre-commit install`
+
 # Create a named feature branch (do this once)
 1. Think of a interesting name for your feature that is short.
 2. Create that feature branch `git checkout -b "[INSERT NAME HERE]"`
