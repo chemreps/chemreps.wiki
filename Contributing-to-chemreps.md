@@ -26,6 +26,7 @@ Thanks for wanting to contribute. Here's some steps to get started.
 
 # Document your code
 1. We use [numpy style docstrings.](https://numpydoc.readthedocs.io/en/latest/format.html) Please document your code with them.
+2. Documentation can be made by entering the `docs` folder and typing `make html`. Open `build/html/index.html` in a browser to see the documentation. 
 
 # Once you finish making the required changes
 1. Squash your commits. Squashing your commits takes all of the commits you made along the way and combines them into a single commit. This rewrites the history on the branch so it only has 1 (or a few) commit(s). 
