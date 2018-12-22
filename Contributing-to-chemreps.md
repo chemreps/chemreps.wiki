@@ -24,6 +24,9 @@ Thanks for wanting to contribute. Here's some steps to get started.
 2. Checkout the feature branch you were working on `git checkout "[INSERT NAME HERE]"`
 3. Continue working as described above.
 
+# Document your code
+1. We use [numpy style docstrings.](https://numpydoc.readthedocs.io/en/latest/format.html) Please document your code with them.
+
 # Once you finish making the required changes
 1. Squash your commits. Squashing your commits takes all of the commits you made along the way and combines them into a single commit. This rewrites the history on the branch so it only has 1 (or a few) commit(s). 
 2. Run `git log` and see how many commits back you want to commit. Copy the hash (all the numbers) of that commit. If you made 8 commits grab the hash of the commit 9 commits back.
