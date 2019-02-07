@@ -16,7 +16,7 @@ Thanks for wanting to contribute. Here's some steps to get started.
 # Make the necessary changes to files
 1. Code!
 2. Using git add the changed files `git add [FILENAME]`
-3. Commit the changes with a useful message `git add -m "[MESSAGE]"` or for longer commit messages `git commit` will open a text editor like `vim`. You can change the `$EDITOR` environment variable to control what editor opens.
+3. Commit the changes with a useful message `git commit -m "[MESSAGE]"` or for longer commit messages `git commit` will open a text editor like `vim`. You can change the `$EDITOR` environment variable to control what editor opens.
 4. Push the changes to your github `git push`. If you look at the github page for your fork you will now see the commits. You can also see this with `git log`
 
 # If you work from multiple computers
